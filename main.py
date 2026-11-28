@@ -29,7 +29,7 @@ app = FastAPI(title="MPLADS Fraud Detection API", version="2.1")
 # CORS: only the GitHub Pages dashboard may call this API from a browser.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://harshit-gill.github.io"],
+    allow_origins=["https://harshitgill.me", "https://www.harshitgill.me", "https://harshit-gill.github.io"],
     allow_methods=["GET", "POST"],
     allow_headers=["*"],
 )
